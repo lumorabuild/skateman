@@ -2,93 +2,50 @@
 <html lang="en-US">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Gallery – SKATEMAN</title>
-    <link rel="shortcut icon" href="assets/images/LOGO.png" type="image/x-icon">
-    <link rel="apple-touch-icon" href="assets/images/LOGO.png">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="/assets/images/LOGO.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/assets/images/LOGO.png">
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <script src="/assets/js/shared.js"></script>
 </head>
 <body>
 
-    <!-- ===== HEADER ===== -->
-    <header class="main_header">
-        <div class="header_wrapper">
-            <div class="logo">
-                <a href="index.html">
-                    <span class="logo-text">SKATE<span>MAN</span></span>
-                </a>
-            </div>
-            <nav id="main-nav">
-                <ul class="menu">
-                    <li><a href="index.html">Home</a></li>
-                    <li class="current-menu-item"><a href="gallery.html">Gallery</a></li>
-                    <li><a href="stories.html">Storys</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="https://gofund.me/de75a775" target="_blank">Donate Now</a></li>
-                </ul>
-            </nav>
-            <div class="socials">
-                <ul class="socials_list">
-                    <li><a href="https://www.facebook.com/skateman.ca" target="_blank" class="ico_social_facebook" title="Facebook">Facebook</a></li>
-                    <li><a href="https://www.pinterest.ca/kevinebra/" target="_blank" class="ico_social_pinterest" title="Pinterest">Pinterest</a></li>
-                    <li><a href="https://twitter.com/skatemanca" target="_blank" class="ico_social_twitter" title="Twitter">Twitter</a></li>
-                    <li><a href="https://www.instagram.com/kevin.ebra/" target="_blank" class="ico_social_instagram" title="Instagram">Instagram</a></li>
-                    <li><a href="https://skatemanca.tumblr.com/" target="_blank" class="ico_social_tumblr" title="Tumblr">Tumblr</a></li>
-                    <li><a href="https://flickr.com/photos/38443316@N02/" target="_blank" class="ico_social_flickr" title="Flickr">Flickr</a></li>
-                    <li><a href="https://www.youtube.com/c/SkatemanTv/" target="_blank" class="ico_social_youtube" title="YouTube">YouTube</a></li>
-                    <li><a href="https://vimeo.com/skatemanca" target="_blank" class="ico_social_vimeo" title="Vimeo">Vimeo</a></li>
-                    <li><a href="https://www.linkedin.com/company/skateman-ltd/" target="_blank" class="ico_social_linked" title="LinkedIn">LinkedIn</a></li>
-                </ul>
-                <span class="phone">+1 604 600 7474</span>
-            </div>
-            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </header>
+<div id="shared-header"></div>
+<script>SHARED.renderHeader('gallery');</script>
 
-    <!-- ===== PAGE CONTENT ===== -->
-    <div class="page-content">
-        <h1 class="page-title">Gallery</h1>
-        <p style="margin-bottom:30px; color:var(--text);">Browse through our photo collections from around the world.</p>
-        
-        <div class="albums-grid stagger-children" id="albums-grid">
-            <!-- Canada Album -->
-            <a href="gallery/canada.html" class="album-card reveal">
-                <img src="assets/images/canada/canada_1.jpg" alt="Canada Gallery">
-                <div class="album-info">
-                    <h2>Canada</h2>
-                    <p>28 pictures</p>
-                </div>
-            </a>
-            
-            <!-- Turkey Album -->
-            <a href="gallery/turkey.html" class="album-card reveal">
-                <img src="assets/images/turkey/turkey_1.jpg" alt="Turkey Gallery">
-                <div class="album-info">
-                    <h2>Turkey</h2>
-                    <p>21 pictures</p>
-                </div>
-            </a>
-            
-            <!-- Iran Album -->
-            <a href="gallery/iran.html" class="album-card reveal">
-                <img src="assets/images/iran/iran_1.jpeg" alt="Iran Gallery">
-                <div class="album-info">
-                    <h2>Iran</h2>
-                    <p>7 pictures</p>
-                </div>
-            </a>
-        </div>
+<div class="page-content-wrapper">
+<div class="page-content">
+    <h1 class="page-title">Gallery</h1>
+    
+    <div class="albums-grid">
+        <a href="/gallery/canada.html" class="album-card">
+            <img src="/assets/images/canada/canada_1.jpg" alt="Canada Gallery">
+            <div class="album-info">
+                <h3>Canada</h3>
+                <p>28 pictures</p>
+            </div>
+        </a>
+        <a href="/gallery/turkey.html" class="album-card">
+            <img src="/assets/images/turkey/turkey_1.jpg" alt="Turkey Gallery">
+            <div class="album-info">
+                <h3>Turkey</h3>
+                <p>21 pictures</p>
+            </div>
+        </a>
+        <a href="/gallery/iran.html" class="album-card">
+            <img src="/assets/images/iran/iran_1.jpeg" alt="Iran Gallery">
+            <div class="album-info">
+                <h3>Iran</h3>
+                <p>7 pictures</p>
+            </div>
+        </a>
     </div>
+</div>
+</div>
 
-    <!-- ===== FOOTER ===== -->
-    <footer class="main_footer">
-        <p class="copyright">&copy; 2026 <span>SKATEMAN</span>. All rights reserved.</p>
-    </footer>
-
-    <script src="assets/js/main.js"></script>
+<div id="shared-footer"></div>
+<script>SHARED.renderFooter();</script>
+<script src="/assets/js/main.js"></script>
 </body>
 </html>
